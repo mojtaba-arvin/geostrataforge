@@ -1,18 +1,27 @@
-# GitHub Repository Bootstrap
+# GeoStrataForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Mineral-exploration intelligence that integrates geological, geophysical, drilling, satellite, and remote-sensing evidence to identify subsurface patterns, model prospectivity and uncertainty, and prioritize targets for expert review and field validation.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Mineral exploration decisions depend on heterogeneous evidence collected at different times, scales, and levels of confidence. GeoStrataForge is intended to help exploration teams interpret these layers together, understand the evidence behind prospectivity hypotheses, and prioritize areas for qualified geological review.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Bringing authorized geological, geophysical, drilling, satellite, and remote-sensing evidence into a traceable context.
+- Identifying subsurface patterns across individual and combined evidence layers.
+- Producing prospectivity hypotheses with explicit uncertainty and supporting evidence.
+- Prioritizing areas for expert review and field validation.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of a confirmed deposit, validated model, measured exploration improvement, or commercial traction. Model output is not a drilling instruction and does not replace qualified geologist review or field validation.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not GeoStrataForge product capabilities.
 
 ## Why this exists
 
