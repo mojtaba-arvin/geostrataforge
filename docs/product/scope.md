@@ -48,7 +48,7 @@ The scope below describes capability areas and product requirements to validate.
 ## Data rights, provenance, and quality requirements to validate
 
 - Licensing and permitted use for every dataset.
-- Source identity, acquisition time, coordinate reference systems, units, and transformations.
+- dataset origin, acquisition time, coordinate reference systems, units, and transformations.
 - Source hashes or equivalent integrity evidence where appropriate.
 - Spatial coverage, resolution, missing data, and quality limitations.
 - Authorization, customer-data separation, retention, and deletion.
